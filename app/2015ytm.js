@@ -117,7 +117,7 @@ HEADER_SHORTER_SIZE_expflag = localStorage.getItem("HEADER_SHORTER_SIZE");
 HEADER_WHITE_BTN_COLORS_expflag = localStorage.getItem("HEADER_WHITE_BTN_COLORS");
 HEADER_RED_STYLE_expflag = localStorage.getItem("HEADER_RED_STYLE");
 if (HEADER_RED_STYLE_expflag == undefined) {
-localStorage.setItem("HEADER_RED_STYLE", "true");
+localStorage.setItem("HEADER_RED_STYLE", "false");
 HEADER_RED_STYLE_expflag = localStorage.getItem("HEADER_RED_STYLE");
 }
 PIVOT_SHORTER_SIZE_expflag = localStorage.getItem("PIVOT_SHORTER_SIZE");
