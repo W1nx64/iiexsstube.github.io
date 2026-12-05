@@ -46,7 +46,7 @@ function aboutYTm15() {
 YouTube Mobile 2015/YTm15<img class="ytm15-logo ytm15-img" src="YouTube Mobile 2015 Logo (with shadow).png"></img>
     </div>
     <div class="about-page-subheading">
-The 2015 YouTube experience, brought back to your smart device
+iiexss tube, fork of ytm15
     </div>
     </div>
     </div>
@@ -54,18 +54,18 @@ The 2015 YouTube experience, brought back to your smart device
     <div class="ap-shelf">
     <div class="ap-shelf-header">
     <h3>
-What is YTm15/YouTube Mobile 2015?
+What is iiexsstube ?
     </h3>
     </div>
 
     <div class="ap-shelf-content">
-    <div class="ap-shelf-text">YouTube Mobile 2015 (also known as YTm15) is a project of mine to rebuild the 2015 version of the interface of YouTube for mobile. The creator of YTm15 is Yacine Ghuloum.
+    <div class="ap-shelf-text">iiexsstube is an fork of ytm15 creating a custom modern material2 experience.
 
 This project has been ongoing since Feb 2024, in an effort to ensure that you can relive a nostalgic experience of what it was like to use the YouTube mobile app back in 2015. (Or just for people who want to use YT with an older look<!-- ig -->)
 
 YTm15 is based off of version 10 of the Android YT app
 <!-- The line below was previously: "Please note that YTm15 as it is in its current state is unfinished, so a lot of things you'd expect to see in something like this (e.g. channel pages, search page, playlist page, and even watchpage) are not present/built/finished in this app yet" -->
-Please note YTm15 as it is right now is currently in an unfinished state, so it's expected to find bugs and missing/unfinished features/pages/stuff here and there
+its unfinished tho
 </div>
     </div>
     </div>
@@ -73,7 +73,7 @@ Please note YTm15 as it is right now is currently in an unfinished state, so it'
     <div class="ap-shelf">
     <div class="ap-shelf-header">
     <h3>
-Stuff YTm15 makes use of
+Stuff iiexsstube makes use of
     </h3>
     </div>
 
