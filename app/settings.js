@@ -685,21 +685,10 @@ function settingsPage() {
       },
       {
         "type": "boolean",
-        "title": "APP_HELVETICA_NEUE_FONT",
-        "subtitle": "",
-        "pressed": APP_HELVETICA_NEUE_FONT_expflag == "true",
-        "pressed-default": false,
-        "disabled": false,
-        "lsitem": "APP_HELVETICA_NEUE_FONT"
-      },
-      {
-        "type": "boolean",
-        "title": "APP_NEW_ERROR_SCREEN",
         "subtitle": "",
         "pressed": APP_NEW_ERROR_SCREEN_expflag == "true",
-        "pressed-default": false,
+        "pressed-default": true,
         "disabled": false,
-        "lsitem": "APP_NEW_ERROR_SCREEN"
       },
       {
         "type": "text",
@@ -721,21 +710,17 @@ function settingsPage() {
       },
       {
         "type": "boolean",
-        "title": "APP_NO_ANDROID_ANIMATIONS",
         "subtitle": "",
         "pressed": APP_NO_ANDROID_ANIMATIONS_expflag == "true",
-        "pressed-default": false,
+        "pressed-default": true,
         "disabled": false,
-        "lsitem": "APP_NO_ANDROID_ANIMATIONS"
       },
       {
         "type": "boolean",
-        "title": "WEB_IOS_SPINNER",
         "subtitle": "",
         "pressed": WEB_IOS_SPINNER_expflag == "true",
-        "pressed-default": false,
+        "pressed-default": true,
         "disabled": false,
-        "lsitem": "WEB_IOS_SPINNER"
       },
       {
         "type": "boolean",
