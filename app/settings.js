@@ -489,15 +489,6 @@ function settingsPage() {
       },
       {
         "type": "boolean",
-        "title": "HEADER_RED_STYLE",
-        "subtitle": "",
-        "pressed": HEADER_RED_STYLE_expflag == "false",
-        "pressed-default": true,
-        "disabled": true,
-        "lsitem": "HEADER_RED_STYLE"
-      },
-      {
-        "type": "boolean",
         "title": "PIVOT_SHORTER_SIZE",
         "subtitle": "",
         "pressed": PIVOT_SHORTER_SIZE_expflag == "true",
@@ -586,15 +577,6 @@ function settingsPage() {
         "pressed-default": false,
         "disabled": false,
         "lsitem": "WATCH_AUTONAV_TITLE_USE_UPNEXT"
-      },
-      {
-        "type": "boolean",
-        "title": "APP_DEMATERIALIZE_UI",
-        "subtitle": "",
-        "pressed": APP_DEMATERIALIZE_UI_expflag == "true",
-        "pressed-default": false,
-        "disabled": false,
-        "lsitem": "APP_DEMATERIALIZE_UI"
       },
       {
         "type": "boolean",
